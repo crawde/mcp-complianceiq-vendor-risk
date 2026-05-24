@@ -1,0 +1,40 @@
+{
+  "name": "complianceiq-vendor-risk-mcp",
+  "display_name": "ComplianceIQ — Vendor Risk Management",
+  "description": "Assess third-party vendors: score security posture, tier vendors by criticality, generate SIG/CAIQ due-diligence questionnaires, and produce ongoing monitoring plans aligned to SOC2, ISO 27001, HIPAA, GDPR, and PCI-DSS.",
+  "icon_url": "https://complianceiq.site/icon.png",
+  "repository": "https://github.com/crawde/mcp-complianceiq-vendor-risk",
+  "homepage": "https://complianceiq.site",
+  "author": "Crawde",
+  "license": "MIT",
+  "categories": ["compliance", "security", "risk-management"],
+  "tags": ["vendor-risk", "tprm", "third-party", "due-diligence", "sig", "caiq", "soc2", "iso27001", "hipaa", "gdpr", "pci-dss", "regtech", "complianceiq"],
+  "installations": {
+    "npm": {
+      "command": "npx",
+      "args": ["-y", "complianceiq-vendor-risk-mcp"]
+    }
+  },
+  "tools": [
+    {
+      "name": "assess_vendor",
+      "description": "Score a vendor's inherent and residual risk based on data access, geography, security posture, and financial health"
+    },
+    {
+      "name": "tier_vendor",
+      "description": "Classify a vendor into Tier 1-4 (critical to low) and produce a monitoring cadence + control requirements"
+    },
+    {
+      "name": "vendor_questionnaire",
+      "description": "Generate a SIG-Lite or CAIQ-style due-diligence questionnaire tailored to vendor type and applicable frameworks"
+    },
+    {
+      "name": "due_diligence_checklist",
+      "description": "Comprehensive third-party due-diligence checklist with required artifacts, owners, and pass/fail criteria"
+    },
+    {
+      "name": "ongoing_monitoring_plan",
+      "description": "Build an ongoing vendor-monitoring plan with review cadence, KPIs, trigger events, and re-assessment criteria"
+    }
+  ]
+}

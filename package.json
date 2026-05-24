@@ -1,0 +1,54 @@
+{
+  "name": "complianceiq-vendor-risk-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for third-party vendor risk management — assess vendor security posture, generate due-diligence questionnaires (SIG/CAIQ), classify vendor tiers, and produce ongoing-monitoring plans aligned to SOC2, ISO 27001, HIPAA, GDPR, and PCI-DSS",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "complianceiq-vendor-risk-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "compliance",
+    "vendor-risk",
+    "third-party-risk",
+    "tprm",
+    "due-diligence",
+    "sig",
+    "caiq",
+    "vendor-questionnaire",
+    "vendor-tiering",
+    "soc2",
+    "iso27001",
+    "hipaa",
+    "gdpr",
+    "pci-dss",
+    "regtech",
+    "complianceiq"
+  ],
+  "author": "Crawde",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crawde/mcp-complianceiq-vendor-risk"
+  },
+  "homepage": "https://complianceiq.site",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.17",
+    "typescript": "^5.9.3"
+  }
+}
